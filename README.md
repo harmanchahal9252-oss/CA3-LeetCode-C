@@ -1,5 +1,3 @@
-# CA3-LeetCode-C
-
 CA3 – LeetCode problem solutions implemented in C.
 
 All solutions are written in the C programming language, with one problem per file.
